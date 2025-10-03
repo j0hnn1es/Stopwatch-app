@@ -1,0 +1,55 @@
+@import url("https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+
+body {
+  background-color: #f0f0f0;
+  font-family: "Courier Prime", monospace;
+}
+
+h1 {
+  text-align: center;
+  font-size: 3em;
+  font-family: "Courier Prime", monospace;
+  margin-top: 50px;
+  width: 100%;
+}
+
+.stopwatch {
+  width: 90%;
+  max-width: 650px;
+  height: 230px;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+    url("images/background.png");
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  padding: 50px, 0;
+  color: #fff;
+  margin: 200px auto 0;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.3);
+}
+.stopwatch h1 {
+  font-size: 65px;
+  margin-top: 60px;
+  font-weight: 300;
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.buttons img {
+  width: 80px;
+  margin: 0 20px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.buttons img:hover {
+  transform: scale(1.1);
+}
+.buttons img:active {
+  transform: scale(0.9);
+}
+.buttons img:nth-child(2) {
+  width: 80px;
+}
